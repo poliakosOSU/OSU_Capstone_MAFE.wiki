@@ -1,1 +1,0 @@
-This page contains the various options which are currently supported by the form builder.
